@@ -1,7 +1,7 @@
-# Use cases we wan't to support
+## Use cases we want to support
 
-# Use cases that are out of tsrc scope
+## Use cases that are out of tsrc scope
 
-# Tentative CLI syntax
+## Tentative CLI syntax
 
-# Tentative Python API
+## Tentative Python API
